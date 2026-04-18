@@ -4,8 +4,8 @@ import { createLogger } from '@sim/logger'
 import { and, desc, eq } from 'drizzle-orm'
 import { GetWorkflowLogs } from '@/lib/copilot/generated/tool-catalog-v1'
 import type { BaseServerTool } from '@/lib/copilot/tools/server/base-tool'
+import type { TraceSpan } from '@/lib/logs/types'
 import { authorizeWorkflowByWorkspacePermission } from '@/lib/workflows/utils'
-import type { TraceSpan } from '@/stores/logs/filters/types'
 
 const logger = createLogger('GetWorkflowLogsServerTool')
 
